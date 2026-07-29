@@ -1,0 +1,44 @@
+{
+  "name": "railway",
+  "version": "0.1.0",
+  "description": "Operate, monitor, and troubleshoot Railway projects from Codex through Railway's hosted MCP server and curated agent skill.",
+  "author": {
+    "name": "Guilherme"
+  },
+  "homepage": "https://docs.railway.com/agents",
+  "repository": "https://github.com/Sholdam/railway-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "railway",
+    "deployment",
+    "hosting",
+    "infrastructure",
+    "logs",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Railway",
+    "shortDescription": "Operate and troubleshoot Railway without dashboard inspection.",
+    "longDescription": "Connect Codex to Railway's hosted MCP server to inspect projects, services, deployments, logs, metrics, variables, domains, and databases. The bundled Railway skill prioritizes platform data over manual dashboard debugging and applies verification and safety rules to infrastructure changes.",
+    "developerName": "Guilherme, powered by Railway",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://railway.com",
+    "privacyPolicyURL": "https://railway.com/legal/privacy",
+    "termsOfServiceURL": "https://railway.com/legal/terms",
+    "defaultPrompt": [
+      "Diagnose the latest Railway deployment.",
+      "Check the health of my Railway project.",
+      "Inspect Railway logs and suggest a fix."
+    ],
+    "brandColor": "#0B0D0E",
+    "composerIcon": "./.codex-plugin/assets/railway-logo-light.svg",
+    "logo": "./.codex-plugin/assets/railway-logo-light.svg",
+    "screenshots": []
+  }
+}

@@ -1,0 +1,15 @@
+interface:
+  display_name: "Railway Ops"
+  short_description: "Operar e diagnosticar projetos Railway"
+  default_prompt: "Use $use-railway para diagnosticar meu projeto Railway pelos dados da plataforma."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "railway"
+      description: "Servidor MCP hospedado oficial da Railway"
+      transport: "streamable_http"
+      url: "https://mcp.railway.com"
+
+policy:
+  allow_implicit_invocation: true
